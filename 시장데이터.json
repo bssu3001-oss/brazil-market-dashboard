@@ -7,9 +7,9 @@
   "from_hi": -19.6,
   "ewz": 31.18,
   "usdbrl": 5.68,
-  "vix": 20.7,
-  "dxy": 104.58,
-  "crude": 88.0,
+  "vix": 21.5,
+  "dxy": 104.82,
+  "crude": 90.4,
   "vale": 10.26,
   "ewz_pct": 1.63,
   "vale_pct": 0.49,
@@ -20,6 +20,6 @@
   "score_pct": 56,
   "score_label": "매수 검토",
   "score_emoji": "🟢",
-  "score_desc": "브렌트유 $88.0 고유가",
-  "updated_at": "2026-12-10 08:16 KST"
+  "score_desc": "브렌트유 $90.4 고유가",
+  "updated_at": "2026-12-10 19:17 KST"
 }
