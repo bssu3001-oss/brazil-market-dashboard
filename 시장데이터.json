@@ -6,9 +6,9 @@
   "mom4": -1.28,
   "from_hi": -19.6,
   "ewz": 29.91,
-  "usdbrl": 5.72,
+  "usdbrl": 5.71,
   "vix": 17.7,
-  "dxy": 107.45,
+  "dxy": 107.44,
   "crude": null,
   "vale": 9.55,
   "ewz_pct": -0.23,
@@ -21,5 +21,5 @@
   "score_label": "매수 검토",
   "score_emoji": "🟢",
   "score_desc": "VIX 17.7 안정",
-  "updated_at": "2027-01-01 11:35 KST"
+  "updated_at": "2027-01-02 01:29 KST"
 }
